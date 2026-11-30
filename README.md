@@ -1,3 +1,5 @@
+# Autor: Pedro Emanuel do Nascimento Lima
+
 # React + Vite
 
 ## Interface do projeto
